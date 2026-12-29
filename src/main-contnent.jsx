@@ -4,7 +4,6 @@ import { Binary, Calculator, Lightbulb } from 'lucide-react';
 import SevenSegmentDecoderTab from "./Tab-7-seg-Decoder.jsx"
 import BinaryRepresentationTab from "./Tab-Binary-Rep.jsx"
 import { Card } from '@/components/ui/card.tsx';
-import ComingSoon from "./CommingSoon.jsx"
 import Footer from "./footer";
 import { ALUComponent } from "./Tab-ALU.jsx"
 
@@ -72,24 +71,12 @@ export default function MainContent() {
             {/* 7-Segment Decoder Tab */}
             <SevenSegmentDecoderTab />
             {/* Binary Representation Tab */}
-            {/* <BinaryRepresentationTab /> */}
-
-
-            {/* Coming Soon Tab */}
-            
-             <TabsContent value="representation" className="space-y-6"> 
-                <ComingSoon />
-             </TabsContent>
-
-            <TabsContent value="alu" className="space-y-6"> 
-                <ComingSoon />
-             </TabsContent>
-
+            <BinaryRepresentationTab />
 
             {/* ALU Tab */}
-            {/* <TabsContent value="alu" className="space-y-6">
+            <TabsContent value="alu" className="space-y-6">
               <ALUComponent />
-            </TabsContent> */}
+            </TabsContent>
           </Tabs>
         </main>
 

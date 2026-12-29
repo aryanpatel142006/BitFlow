@@ -60,7 +60,7 @@ export function BinaryRepresentation({ bits }) {
   ];
 
   return (
-    <div className="space-y-3">
+    <div className="dark space-y-3">
       <div className="bg-gradient-to-r from-blue-950 to-purple-950 p-4 rounded-lg border border-blue-800">
         <div className="text-center space-y-1">
           <div className="text-sm text-blue-300 font-medium">Raw Binary</div>

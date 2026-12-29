@@ -4,7 +4,7 @@ import React, { useState } from 'react';
 import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { BinaryInput } from './components/BinaryInput';
-// import { SevenSegmentDisplay } from './components/SevenSegmentDisplay';
+import { SevenSegmentDisplay } from './components/SevenSegmentDisplay';
 import { Plus, Minus, AlertTriangle } from 'lucide-react';
 
 export function ALUComponent() {
@@ -120,7 +120,7 @@ export function ALUComponent() {
             onClick={() => setSignedMode(!signedMode)}
             variant="outline"
             size="sm"
-            className="w-48"
+            className="w-64"
           >
             Mode: {signedMode ? 'Signed (2\'s Complement)' : 'Unsigned'}
           </Button>

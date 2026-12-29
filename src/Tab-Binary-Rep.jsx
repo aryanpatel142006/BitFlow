@@ -1,6 +1,6 @@
 import { React, useState } from "react";
 
-import { Tabs, TabsList, TabsTrigger, TabsContent } from "./components/ui/tabs.js"
+import { Tabs, TabsList, TabsTrigger, TabsContent } from "./components/ui/tabs"
 import { BinaryRepresentation } from "./components/BinaryRepresentation.jsx";
 import { Card } from '@/components/ui/card';
 import { BinaryInput } from '@/components/BinaryInput';
